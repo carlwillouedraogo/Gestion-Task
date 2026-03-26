@@ -44,8 +44,6 @@ Chaque tâche possède des attributs tels que la description, la date de créati
 
 ---
 
-### Étapes
-
 ## ⚠️ Configuration de la base de données
 
 Avant de lancer l'application, vous devez configurer votre connexion à MySQL.
